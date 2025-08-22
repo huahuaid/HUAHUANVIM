@@ -43,6 +43,8 @@ local plugins = {
 	"numToStr/Comment.nvim", -- gcc和gc注释
 	"windwp/nvim-autopairs", -- 自动补全括号
 	"akinsho/bufferline.nvim", -- buffer分割线
+	{'akinsho/toggleterm.nvim', version = "*", config = true}, -- terminal插件
+	{"sphamba/smear-cursor.nvim"},
 }
 local opts = {} -- 注意要定义这个变量
 

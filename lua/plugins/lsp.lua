@@ -14,3 +14,7 @@ require("mason-lspconfig").setup({
 	},
 	automatic_installation = true,
 })
+
+require'lspconfig'.lua_ls.setup{
+	capabilities = capabilities
+}
