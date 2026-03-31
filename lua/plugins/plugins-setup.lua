@@ -45,6 +45,34 @@ local plugins = {
 	"akinsho/bufferline.nvim", -- buffer分割线
 	{'akinsho/toggleterm.nvim', version = "*", config = true}, -- terminal插件
 	{"sphamba/smear-cursor.nvim"},
+
+
+	-- New
+	{ "folke/noice.nvim",event = "VeryLazy",
+		dependencies = { "MunifTanjim/nui.nvim", "rcarriga/nvim-notify" }
+	},
+	-- Dashboard
+	{
+		"nvimdev/dashboard-nvim",
+		event = "VimEnter",
+		dependencies = { "nvim-tree/nvim-web-devicons" },
+	},
+	-- render markdown
+	{
+		"MeanderingProgrammer/render-markdown.nvim",
+		ft = { "markdown" },
+		dependencies = { "nvim-treesitter/nvim-treesitter", "nvim-mini/mini.nvim" },
+	},
+
+	{ "lukas-reineke/indent-blankline.nvim", main = "ibl",                 event = "BufReadPre" },
+	-- aerial
+	{
+		"stevearc/aerial.nvim",
+		event = "VeryLazy",
+		dependencies = { "nvim-treesitter/nvim-treesitter", "nvim-tree/nvim-web-devicons" },
+	},
+	-- Git
+	{ "lewis6991/gitsigns.nvim",   event = "BufReadPre" },
 }
 local opts = {} -- 注意要定义这个变量
 

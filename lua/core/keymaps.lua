@@ -25,3 +25,5 @@ keymap.set("n", "<leader>e", ":NvimTreeToggle<CR>")
 keymap.set("n", "<S-L>", ":bnext<CR>")
 keymap.set("n", "<S-H>", ":bprevious<CR>")
 keymap.set("n", "<leader>x", ":bdelete<CR>")
+
+vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle<CR>", { desc = "Aerial Outline" })
